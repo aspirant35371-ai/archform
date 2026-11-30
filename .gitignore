@@ -1,0 +1,13 @@
+# Dependencies
+node_modules/
+
+# Production output
+dist/
+dist-ssr/
+
+# Local environment & editor files
+.env
+.env.*
+*.local
+.DS_Store
+*.log
